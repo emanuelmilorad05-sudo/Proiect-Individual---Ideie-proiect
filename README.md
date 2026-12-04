@@ -10,4 +10,5 @@ facilitati de adaugat:
 
 3.alerte meteo personalizate.
 
-4. adaugarea ai-ului in aplicatia meteo
+4.adaugarea ai-ului in aplicatia meteo
+
