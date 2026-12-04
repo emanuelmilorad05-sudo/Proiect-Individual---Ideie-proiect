@@ -6,6 +6,8 @@ facilitati de adaugat:
 
 1.recomandari pentru metoda de transport dorita, cat de favorabil este vremea.
 
-2. Salvarea oraselor favorite pentru cautare mai rapida a vremii.
+2.Salvarea oraselor favorite pentru cautare mai rapida a vremii.
 
 3.alerte meteo personalizate.
+
+4. adaugarea ai-ului in aplicatia meteo
